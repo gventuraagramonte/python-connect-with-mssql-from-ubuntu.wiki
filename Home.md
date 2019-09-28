@@ -41,3 +41,13 @@ $ sudo apt-get update
 $ sudo ACCEPT_EULA=Y apt-get -y install mssql-tools
 
 $ sudo apt-get install unixodbc-dev
+
+$ echo 'export PATH="$PATH:/opt/mssql-tools/bin"' >> ~/.bash_profile
+
+$ echo 'export PATH="$PATH:/opt/mssql-tools/bin"' >> ~/.bashrc
+
+$ source ~/.bashrc
+
+$ sqlcmd -S 127.0.0.1 -U SA 
+
+If you present the next error:

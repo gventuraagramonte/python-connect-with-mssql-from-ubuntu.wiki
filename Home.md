@@ -76,3 +76,32 @@ $ sudo ln -s /usr/lib/x86_64-linux-gnu/libcrypto.so.1.0.0 /opt/mssql/lib/libcryp
 FINALLY
 
 $ sudo systemctl start mssql-server
+
+Now you exec the next command:
+
+$ sqlcmd -S 127.0.0.1 -U SA
+
+ Insert your password:****** (this is a comment)!!!!
+
+You test your mssql, creating a database
+
+1> CREATE DATABASE testDB;
+2> GO
+"created testDB database"
+
+The next steps, create a table Employees
+1> USE testDB;
+2> GO
+
+1> CREATE TABLE Employees(Name varchar(36) not null, Location varchar(36) not null);
+2> GO
+
+For verified, you enter:
+1> Select * from Employees;
+2> GO
+
+The table is empty;
+
+
+In other terminal of Ubuntu 18.04, you execute the next file python:
+

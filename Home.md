@@ -2,7 +2,7 @@ Welcome to the python-connect-with-mssql-from-ubuntu wiki!
 
 This repository help to connect python to mssql server 2017 from ubuntu 18.04
 
-Install mssql in ubuntu 18.04
+## Install mssql in ubuntu 18.04
 $ sudo su
 
 $ sudo apt-get update
@@ -24,7 +24,7 @@ $ sudo apt-get install -y mssql-server
 
 $ sudo /opt/mssql/bin/sqlservr-setup
 
-2. If you want verified the installation, you can use the next command:
+## 2. If you want verified the installation, you can use the next command:
 
 $ systemctl status mssql-server.service
 ![](https://raw.githubusercontent.com/gventuraagramonte/python-connect-with-mssql-from-ubuntu/master/1.PNG)

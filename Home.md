@@ -114,3 +114,4 @@ After of execute, you consult the table in the sqlcommand:
 1>select * from Employees;
 2>GO
 
+![DATABASE](https://github.com/gventuraagramonte/python-connect-with-mssql-from-ubuntu/blob/master/3.PNG?raw=true)

@@ -37,5 +37,7 @@ $ systemctl status mssql-server.service
 $ curl https://packages.microsoft.com/config/ubuntu/16.04/prod.list | sudo tee etc/apt/sources.list.d/msprod.list
 
 $ sudo apt-get update
+
 $ sudo ACCEPT_EULA=Y apt-get -y install mssql-tools
+
 $ sudo apt-get install unixodbc-dev

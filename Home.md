@@ -27,4 +27,15 @@ $ sudo /opt/mssql/bin/sqlservr-setup
 ## 2. If you want verified the installation, you can use the next command:
 
 $ systemctl status mssql-server.service
+
+### This image is reference!
+
 ![](https://raw.githubusercontent.com/gventuraagramonte/python-connect-with-mssql-from-ubuntu/master/1.PNG)
+
+##3. Install MS SQL tools and unixODBC plugin
+
+$ curl https://packages.microsoft.com/config/ubuntu/16.04/prod.list | sudo tee etc/apt/sources.list.d/msprod.list
+
+$ sudo apt-get update
+$ sudo ACCEPT_EULA=Y apt-get -y install mssql-tools
+$ sudo apt-get install unixodbc-dev

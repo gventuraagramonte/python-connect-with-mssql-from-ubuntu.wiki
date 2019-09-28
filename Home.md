@@ -105,3 +105,12 @@ The table is empty;
 
 In other terminal of Ubuntu 18.04, you execute the next file python:
 
+https://github.com/gventuraagramonte/python-connect-with-mssql-from-ubuntu/blob/master/connect_mssql.py
+
+$ python3 connect_mssql.py
+
+After of execute, you consult the table in the sqlcommand:
+
+1>select * from Employees;
+2>GO
+

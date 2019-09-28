@@ -32,7 +32,7 @@ $ systemctl status mssql-server.service
 
 ![](https://raw.githubusercontent.com/gventuraagramonte/python-connect-with-mssql-from-ubuntu/master/1.PNG)
 
-##3. Install MS SQL tools and unixODBC plugin
+## 3. Install MS SQL tools and unixODBC plugin
 
 $ curl https://packages.microsoft.com/config/ubuntu/16.04/prod.list | sudo tee etc/apt/sources.list.d/msprod.list
 
@@ -53,3 +53,26 @@ $ sqlcmd -S 127.0.0.1 -U SA
 If you present the next error:
 
 ![error](https://github.com/gventuraagramonte/python-connect-with-mssql-from-ubuntu/blob/master/2.PNG?raw=true)
+
+Stop SQL Server
+
+$ sudo systemctl stop mssql-server
+
+$ sudo systemctl edit mssql-server
+
+Introduce the next text:
+
+[Service]
+Environment="LD_LIBRARY_PATH=/opt/mssql/lib"
+
+Press Ctrl+X and Save yes
+
+NEXT
+
+$ sudo ln -s /usr/lib/x86_64-linux-gnu/libssl.so.1.0.0 /opt/mssql/lib/libssl.so 
+
+$ sudo ln -s /usr/lib/x86_64-linux-gnu/libcrypto.so.1.0.0 /opt/mssql/lib/libcrypto.so
+
+FINALLY
+
+$ sudo systemctl start mssql-server

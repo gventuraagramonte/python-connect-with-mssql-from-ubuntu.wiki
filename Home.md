@@ -51,3 +51,5 @@ $ source ~/.bashrc
 $ sqlcmd -S 127.0.0.1 -U SA 
 
 If you present the next error:
+
+![error](https://github.com/gventuraagramonte/python-connect-with-mssql-from-ubuntu/blob/master/2.PNG?raw=true)
